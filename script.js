@@ -1276,7 +1276,7 @@ function updateLyrics(force = false) {
     if (index < 0) {
 
         elements.currentLyric.textContent =
-            "By R - C’est La Vie";
+            "By R - C’est La Vie...";
 
         elements.lyricsStatus.textContent =
             "WAITING FOR PLAYBACK";
